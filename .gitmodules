@@ -1,16 +1,22 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/rodrigosqrt3/rodrigosqrt3.r-universe.dev
 	branch = HEAD
 [submodule "EDE"]
 	path = EDE
-	url = https://github.com/rodrigosqrt3/ede
+	url = https://github.com/rodrigosqrt3/EDE
 [submodule "Rtwalk"]
 	path = Rtwalk
-	url = https://github.com/rodrigosqrt3/rtwalk
+	url = https://github.com/rodrigosqrt3/Rtwalk
+[submodule "atropos"]
+	path = atropos
+	url = https://github.com/rodrigosqrt3/atropos
+[submodule "evtests"]
+	path = evtests
+	url = https://github.com/rodrigosqrt3/evtests
 [submodule "margEVT"]
 	path = margEVT
-	url = https://github.com/rodrigosqrt3/margevt
+	url = https://github.com/rodrigosqrt3/margEVT
 [submodule "rmet"]
 	path = rmet
 	url = https://github.com/rodrigosqrt3/rmet
